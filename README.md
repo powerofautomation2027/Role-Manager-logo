@@ -536,3 +536,8 @@ Any environment with Dataverse. The deploy registers every one in the tenant by 
 If Role Manager helps you, **give the repo a star** ⭐ and share it with your Power Platform community.
 
 </div>
+
+
+https://github.com/user-attachments/assets/ee95068f-a5bf-40ce-a3e2-46ea78e47777
+
+
